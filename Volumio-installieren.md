@@ -2,7 +2,7 @@
 
 Benötigt:
 * Volumio aktuelle Version: [Volumio Download von der Homepage](https://volumio.org/get-started/)
-* Volumio verwendete Version: [Volumio Version 2.657](https://github.com/ElAsturiano/MultiroomSpeaker/blob/master/GrosseDateien/VolumioOS/volumio-2_657-2019-10-18-pi.rar)
+* Volumio verwendete Version: [Volumio Version 2.657](http://updates.volumio.org/pi/volumio/2.657/volumio-2.657-2019-10-18-pi.img.zip)
 * SD Flash Tool wie BalenaEtcher oder Win32DiskImager
 * Micro SD Karte mit mind. 8GB
 * SD Kartenleser und Windows Gerät
