@@ -8,7 +8,7 @@ https://github.com/balbuze/volumio-plugins/raw/master/plugins/audio_interface/br
 
 Anmerkung: Zur Equalisererstellung besitzt man drei Möglichkeiten. <br/>
 a. Die automatische Erstellung durch das brutefir Plugn für volumio. <br/>
-b. Die automatische Generierung eines Equalisers durch REW. ([Funktionsweise Equaliser-/ Filtererstellung mit REW](https://github.com/ElAsturiano/MultiroomSpeaker/wiki/Funktionsweise-Equaliser--Filtererstellung-mit-REW)) <br/>
+b. Die automatische Generierung eines Equalisers durch REW. ([Funktionsweise Equaliser-/ Filtererstellung mit REW](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Funktionsweise-Equaliser--Filtererstellung-mit-REW)) <br/>
 c. Die eigene Erstellung eines Filters via rePhase. <br/><br/>
 Möglichkeit a halte ich für am wenigsten sinnvoll. Das Ergebnis ist schlecht und ändert sich auch nicht, sollte ein besseres Mikrofon verwendet werden. <br/>
 Möglichkeit b wurde in 4. umgesetzt. Man erkennt, dass das gewünschte Ziel gut umgesetzt wurde. Somit ist Möglichkeit b, der Möglichkeit a klar vorzuziehen. <br/>
