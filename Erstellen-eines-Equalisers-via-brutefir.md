@@ -6,6 +6,8 @@ https://github.com/balbuze/volumio-plugins/raw/master/plugins/audio_interface/br
 2. Plugin aktivieren
 3. Erstellen eines Filters: siehe https://volumio.github.io/docs/Plugins_User_Manuals/brutefir/Preparing_your_system.html und folge den Angaben. <br>
 
+Durch die Aktivierung von DRC for Volumio (das brutefir Plugin) und der Aktivierung eines Equalizers, stellt volumio automatisch die Output-Datei um. Das ist auch gut so. Eine händische Veränderung sollte nicht vorgenommen werden.
+
 Anmerkung: Zur Equalisererstellung besitzt man drei Möglichkeiten. <br/>
 a. Die automatische Erstellung durch das brutefir Plugn für volumio. <br/>
 b. Die automatische Generierung eines Equalisers durch REW. ([Funktionsweise Equaliser-/ Filtererstellung mit REW](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Funktionsweise-Equaliser--Filtererstellung-mit-REW)) <br/>
