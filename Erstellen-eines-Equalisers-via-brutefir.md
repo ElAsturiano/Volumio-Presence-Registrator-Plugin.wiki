@@ -5,7 +5,7 @@ zip-Link für brutefir3 (wget):
 https://github.com/balbuze/volumio-plugins/raw/master/plugins/audio_interface/brutefir3/brutefir.zip
 2. Plugin aktivieren. Das Plugin nimmt dabei Veränderungen an dem Wiedergabegerät vor. Hier ist die Änderung für die Nutzung eines Hifiberry AMP2 Shields zu sehen:
 </br>
-![Vergleich Frequenzgänge](https://github.com/ElAsturiano/MultiroomSpeaker/blob/master/Software/Volumio%20Plugins/Julian/Messungen.png)
+(![Vergleich Frequenzgänge](https://github.com/ElAsturiano/MultiroomSpeaker/blob/master/Software/Volumio%20Plugins/Julian/Messungen.png))
 </br>
 </br>
 3. Erstellen eines Filters: siehe https://volumio.github.io/docs/Plugins_User_Manuals/brutefir/Preparing_your_system.html und folge den Angaben. <br>
