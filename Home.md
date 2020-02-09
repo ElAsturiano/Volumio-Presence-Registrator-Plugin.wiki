@@ -32,3 +32,4 @@
 4.1 [Was ist eine Raumkorrektur, wie wird sie gemacht und was verfolgt sie für ein Ziel?](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Was-ist-der-Sinn-einer-Raumkorrektur-und-wie-wird-sie-gemacht) <br/>
 4.2 [Equaliser in Volumio anwenden via brutefir](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Erstellen-eines-Equalisers-via-brutefir)<br/>
 4.3 [Funktionsweise Equaliser-/ Filtererstellung mit REW](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Funktionsweise-Equaliser--Filtererstellung-mit-REW)
+4.4 [Brutefir mit SnapCast](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Brutefir-mit-SnapCast)
