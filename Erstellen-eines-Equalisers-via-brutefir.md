@@ -3,7 +3,10 @@ nicht originales Plugin für volumio installieren:
 https://volumio.github.io/docs/Plugin_System/Plugin_System_Overview.html <br/>
 zip-Link für brutefir3 (wget):
 https://github.com/balbuze/volumio-plugins/raw/master/plugins/audio_interface/brutefir3/brutefir.zip
-2. Plugin aktivieren
+2. Plugin aktivieren. Das Plugin nimmt dabei Veränderungen an dem Wiedergabegerät vor. Hier ist die Änderung für die Nutzung eines Hifiberry AMP2 Shields zu sehen:
+</br>
+![Änderung von Brutefir Plugin](https://github.com/ElAsturiano/MultiroomSpeaker/blob/master/Software/Volumio%20Plugins/Julian/Anderungbrutefir.PNG)
+</br>
 3. Erstellen eines Filters: siehe https://volumio.github.io/docs/Plugins_User_Manuals/brutefir/Preparing_your_system.html und folge den Angaben. <br>
 
 Durch die Aktivierung von DRC for Volumio (das brutefir Plugin) und der Aktivierung eines Equalizers, stellt volumio automatisch die Output-Datei um. Das ist auch gut so. Eine händische Veränderung sollte nicht vorgenommen werden.
