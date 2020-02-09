@@ -7,6 +7,7 @@ https://github.com/balbuze/volumio-plugins/raw/master/plugins/audio_interface/br
 </br>
 ![Änderung von Brutefir Plugin](https://github.com/ElAsturiano/MultiroomSpeaker/blob/master/Software/Volumio%20Plugins/Julian/Anderungbrutefir.PNG) 
 </br>
+</br>
 3. Erstellen eines Filters: siehe https://volumio.github.io/docs/Plugins_User_Manuals/brutefir/Preparing_your_system.html und folge den Angaben. <br>
 
 Durch die Aktivierung von DRC for Volumio (das brutefir Plugin) und der Aktivierung eines Equalizers, stellt volumio automatisch die Output-Datei um. Das ist auch gut so. Eine händische Veränderung sollte nicht vorgenommen werden.
