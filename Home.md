@@ -18,7 +18,7 @@
 2.2 [Verbindung mit Putty einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Verbindung-mit-Putty-einrichten)  
 2.3 [Komplettinstallation der Plugins](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Komplettinstallation-der-Plugins-presence_registrator-und-SnapCast)  
 2.4 [Snapcast einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten)  
-2.5 [presence_registrator einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/presence_registrator-einrichten)  
+2.5 [Presence_registrator einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/presence_registrator-einrichten)  
 
 ***
 ## 3. Plugins schreiben
