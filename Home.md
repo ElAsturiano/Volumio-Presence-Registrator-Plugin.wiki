@@ -14,10 +14,13 @@
 ***
 
 ## 2. Einrichtung 
-2.1 [Volumio installieren](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Volumio-installieren)  
-2.2 [Snapcast installieren und einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-installieren)  
-2.3 [Verbindung mit Putty einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Verbindung-mit-Putty-einrichten)  
-2.4 [Plugin via Command line installieren](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Plugin-via-Command-Line-installieren)  
+2.1 [Volumio installieren](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Volumio-installieren)
+2.2 [Verbindung mit Putty einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Verbindung-mit-Putty-einrichten) 
+2.3 [Komplettinstallation der Plugins](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Komplettinstallation-der-Plugins-presence_registrator-und-SnapCast)
+
+Dieser Abschnitt muss überarbeitet werden:
+2.4 [Snapcast installieren und einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-installieren)  
+2.5 [Plugin via Command line installieren](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Plugin-via-Command-Line-installieren)  
 
 ***
 ## 3. Plugins schreiben
