@@ -14,9 +14,9 @@
 ***
 
 ## 2. Einrichtung 
-2.1 [Volumio installieren](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Volumio-installieren)
-2.2 [Verbindung mit Putty einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Verbindung-mit-Putty-einrichten) 
-2.3 [Komplettinstallation der Plugins](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Komplettinstallation-der-Plugins-presence_registrator-und-SnapCast)
+2.1 [Volumio installieren](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Volumio-installieren)  
+2.2 [Verbindung mit Putty einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Verbindung-mit-Putty-einrichten)  
+2.3 [Komplettinstallation der Plugins](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Komplettinstallation-der-Plugins-presence_registrator-und-SnapCast)  
 
 Dieser Abschnitt muss überarbeitet werden:
 2.4 [Snapcast installieren und einrichten](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-installieren)  
