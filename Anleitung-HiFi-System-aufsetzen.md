@@ -21,9 +21,9 @@ Durch befolgen der [Anleitung für die Komplettinstallation](https://github.com/
 Nun muss [Snapcast](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten) nur noch eingerichtet werden. Dazu steht [hier](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten) eine Anleitung bereit. 
 
 ### 5. Einrichten des Presence Registrator Plugins
+In der Volumio Weboberfläche kann das [Presence_registrator Plugin nun eingerichtet](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/presence_registrator-einrichten) werden. 
 
-
-### 5. Zusammenbau Tür und Raum Bewegungssensoren & Pins 
+### 6. Zusammenbau Tür und Raum Bewegungssensoren & Pins 
 Die Sensoren müssen nun mit den Pins den Einstellungen des Presence Registrator Plugins entsprechend verbunden werden. Dafür können zum Beispiel [Jumper Kabel](https://www.amazon.de/Female-Female-Male-Female-Male-Male-Steckbr%C3%BCcken-Drahtbr%C3%BCcken-bunt/dp/B01EV70C78/ref=asc_df_B01EV70C78/?tag=googshopde-21&linkCode=df0&hvadid=310491639325&hvpos=1o1&hvnetw=g&hvrand=10044612848852186026&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044483&hvtargid=pla-362913641420&psc=1&th=1&psc=1&tag=&ref=&adgrpid=59900935617&hvpone=&hvptwo=&hvadid=310491639325&hvpos=1o1&hvnetw=g&hvrand=10044612848852186026&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044483&hvtargid=pla-362913641420) verwendet werden. Die [Sensoren](http://www.linkerkit.de/index.php?title=LK-PIR) sind folgendermaßen zu verbinden:
 * VCC mit GPIO Pin für 3,3V oder 5V Spannung (z.B. Pin Nr 1) 
 * GND mit GPIO Pin für GND (z.B. Pin Nr 6)
@@ -31,6 +31,6 @@ Die Sensoren müssen nun mit den Pins den Einstellungen des Presence Registrator
 
 Die [Belegung der GPIO Pins](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/GPIO-Pin-Belegung-Raspberry-Hifiberry) eines Raspberry Pi 3b kann [hier](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/GPIO-Pin-Belegung-Raspberry-Hifiberry) eingesehen werden.   
 
-### 6. 3D Case drucken dass über der Tür angebracht werden kann
+### 7. 3D Case drucken dass über der Tür angebracht werden kann
 
 Für die Türsensoren wurden [3D Drucker Vorlagen](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/tree/master/3D%20Modelle) erstellt, mit der die Pi's und die jeweils 2 Sensoren an den Eingangstüren jedes Multi Room Raumes angebracht werden können. Die Cases werden mit Doppelseitigem Klebeband oder Schrauben über den Türen befestigen und die Sensoren eingesetzt. 
