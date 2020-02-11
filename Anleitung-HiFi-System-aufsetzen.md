@@ -14,13 +14,14 @@ Eine zusammenstellung der gesamten benötigten Hardware findest du [hier](https:
 Da unser HiFi System auf Volumio basiert, muss jeder Raspberry im System mit dem Open Source Betriebssystem ausgestattet sein. Aktuell (14.01.2020) läuft das System mit der Volumio [Version 2.657](https://www.dropbox.com/sh/taj49goum4pkukg/AAC3TTTpBEXREGs1MJZ8E4ata?dl=0)
 Wie Volumio installiert wird steht [hier](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Volumio-installieren). Um im folgenden Plugins über Kommandozeile installieren zu können muss zunächst [SSH aktiviert](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/wie-aktiviert-man-SSH-auf-dem-Raspberry) werden und die Verbindung mit [Putty eingerichtet](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Verbindung-mit-Putty-einrichten) werden (Programm um dem Raspberry Befehle per Kommandozeile geben zu können). Zugriff auf die einzelnen Raspberrys erhält man über die IP Adresse. Diese kann man sich durch diverse [Wireless Network Watcher](https://downloads.zdnet.de/3574/wireless-network-watcher/) ausgeben lassen. 
 
-### 3. Snapcast und Presence registrator Plugins installieren  
-[Snapcast](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten) kann entweder über die Volumio Oberfläche direkt, oder über die Kommandozeile installiert werden. Nachdem Snapcast auf allen Pi's [installiert und eingerichtet](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten) ist, ist nun die Installation von unserem [Presence Registrator Plugin](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/tree/master/plugins/presence_registrator) nötig. Lade die .zip Datei runter oder clone das git Repository auf alle Raspberry Pi's und folge den Schritten zur [Installation eines Plugins via Command Line](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Plugin-via-Command-Line-installieren).
+### 3. Snapcast und Presence registrator Plugins installieren 
+Durch befolgen der [Anleitung für die Komplettinstallation](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Komplettinstallation-der-Plugins-presence_registrator-und-SnapCast) des Snapcast und des Presence Registrator Plugins, wird der Pi zu einem Mitglied des Multiroom Systems. 
 
-### 4. Einrichten des Presence Registrator Plugins
-In der Volumio Übersicht (im Browser die IP des Raspberry eingeben), in den Reiter installierte Plugins navigieren. Presence Registrator aktivieren, und in den Einstellungen nach den persönlichen Vorlieben konfigurieren:  
-<a href="https://ibb.co/BfDdMKg"><img src="https://i.ibb.co/YN9YsTt/Settings-Presence-Registrator.jpg" alt="Settings-Presence-Registrator" border="0"></a>  
-Durch den anschließenden Klick auf "Save" werden die Einstellungen gespeichert.   
+### 4. Einrichten von Snapcast
+Nun muss [Snapcast](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten) nur noch eingerichtet werden. Dazu steht [hier](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Snapcast-einrichten) eine Anleitung bereit. 
+
+### 5. Einrichten des Presence Registrator Plugins
+
 
 ### 5. Zusammenbau Tür und Raum Bewegungssensoren & Pins 
 Die Sensoren müssen nun mit den Pins den Einstellungen des Presence Registrator Plugins entsprechend verbunden werden. Dafür können zum Beispiel [Jumper Kabel](https://www.amazon.de/Female-Female-Male-Female-Male-Male-Steckbr%C3%BCcken-Drahtbr%C3%BCcken-bunt/dp/B01EV70C78/ref=asc_df_B01EV70C78/?tag=googshopde-21&linkCode=df0&hvadid=310491639325&hvpos=1o1&hvnetw=g&hvrand=10044612848852186026&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044483&hvtargid=pla-362913641420&psc=1&th=1&psc=1&tag=&ref=&adgrpid=59900935617&hvpone=&hvptwo=&hvadid=310491639325&hvpos=1o1&hvnetw=g&hvrand=10044612848852186026&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9044483&hvtargid=pla-362913641420) verwendet werden. Die [Sensoren](http://www.linkerkit.de/index.php?title=LK-PIR) sind folgendermaßen zu verbinden:
