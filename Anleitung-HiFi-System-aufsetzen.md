@@ -7,7 +7,7 @@ Folgende Kombinationen wurden in unserem Prototyp Multiroom System für 3 Räume
 * Raspberry 3, Audio über Klinken Anschluss  
 * Raspberry Zero Wh, Audio über USB Soundkarte   
 
-Es sind prinzipiell beliebige Kombinationen an Pi's und Shields möglich, je nach gewünschter Audioqualität und Budget. 
+Es sind prinzipiell beliebige Kombinationen an Pi's und Shields möglich, je nach gewünschter Audioqualität für unsere Kombination und Budget. 
 Eine zusammenstellung der gesamten benötigten Hardware findest du [hier](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Hardware-&-Preisliste).  
 
 ### 2. Vorbereiten der Raspberries
