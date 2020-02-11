@@ -33,4 +33,4 @@ Die [Belegung der GPIO Pins](https://github.com/ElAsturiano/Volumio-Presence-Reg
 
 ### 7. 3D Case drucken dass über der Tür angebracht werden kann
 
-Für die Türsensoren wurden [3D Drucker Vorlagen](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/tree/master/3D%20Modelle) erstellt, mit der die Pi's und die jeweils 2 Sensoren an den Eingangstüren jedes Multi Room Raumes angebracht werden können. Die Cases werden mit Doppelseitigem Klebeband oder Schrauben über den Türen befestigen und die Sensoren eingesetzt. 
+Für die Türsensoren wurden [3D Drucker Vorlagen](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/tree/master/3d_models) erstellt, mit der die Pi's und die jeweils 2 Sensoren an den Eingangstüren jedes Multi Room Raumes angebracht werden können. Die Cases werden mit Doppelseitigem Klebeband oder Schrauben über den Türen befestigen und die Sensoren eingesetzt. 
