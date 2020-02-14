@@ -1,6 +1,8 @@
 # Presence Registrator Wiki
 
 ***
+This is the German Wiki homepage. For the English version please head over to [Home En](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Home-En).
+***
 #  Inhaltsverzeichnis
 ## 1. Allgemeines
 1.0 [Installationsanleitung HiFi System](https://github.com/ElAsturiano/Volumio-Presence-Registrator-Plugin/wiki/Anleitung-HiFi-System-aufsetzen)  
